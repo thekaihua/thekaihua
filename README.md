@@ -3,8 +3,8 @@
 </p>
 
 ### About Me
-Design educator by day, restless tinkerer by night.
+Designer founder by day, design educator by night.
 
-- 🔭 Currently teaching UX Design at General Assembly + messing around with code
-- 💬 Ask me about Design, Product, Startups, and Gen AI
+- 🔭 Currently working on an AI startup, teaching UX Design at General Assembly + messing around with code
+- 💬 Ask me about Startups, Design, Product, and Gen AI
 - 📫 Say hi on: [LinkedIn](https://www.linkedin.com/in/thekaihua/)
