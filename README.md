@@ -3,7 +3,7 @@
 </p>
 
 ### About Me
-Designer by day, dabbler by night.
+Designer who builds.
 
 - 🔭 Currently exploring AI stuff
 - 💬 Ask me about Startups, Design, Product, and Gen AI
